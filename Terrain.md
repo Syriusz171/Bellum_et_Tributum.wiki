@@ -29,5 +29,5 @@ Terrain is a type of tile:
 - For new terrain it tries again make new ones but with diminishing result.
 - Terrain generator stops when no more terrain was created.
 - Next cities are generated,
-- Finally tiles when cities are founded are cleared.
+- Finally tiles where cities are founded are cleared.
 ### For more information ask in the disscussions tab!
