@@ -1,6 +1,6 @@
-## Welcome to the Bellum Proelium Devicta Tributum wiki!  
+## Welcome to the Bellum et Tributum wiki!  
 
-Bellum... is the worst strategic game you have encountered so far.  
+Bellum et Tributum is the worst strategic game you have encountered so far.  
 It <ins> **will not***</ins> include production system in form known from other  
 turn-based strategy games! The game will include more-like RTS resourse system and processing chains.  
 ### WARMING
