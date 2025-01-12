@@ -14,5 +14,6 @@
 ### The textures, why?
 - Fighting with GNU Image Manipulation Program is not that easy for me.
 ### May I contribute to Bellum et Tributum?
-- This is extremly problematic since I use Github with browser (CLI and Desktop do not work) so I cannot create clone of repository.
+- This is extremly problematic since I use Github with browser (CLI and Desktop do not work) so I cannot create clone  
+ of repository.
 ###
