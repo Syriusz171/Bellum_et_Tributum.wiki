@@ -51,6 +51,7 @@ If town health is below 0 the town becomes ruined and has negative health up to 
 It will stay as ruinded until health <= 0.  
 Even if town is ruined, armies can still defend it.  
 When village health is <=0 and no army is defending it, it can be conquered.  
+Villages, like armies, health 2 health per turn.
 ## Creating armies in villages
 - You can recruit armies in villages every 5 turns (if it is not a city).
 ## Tips
