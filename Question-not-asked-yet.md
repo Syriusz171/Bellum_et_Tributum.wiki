@@ -1,4 +1,4 @@
-## Question not asked yet (QNAY). You may find here a few usefull pieces of information:
+## Questions not asked yet (QNAY). You may find here a few usefull pieces of information:
 ### Is this game playable?
 - Yes, it is but it is not completed since there will be more content soon (or never)!
 ### Why Player2 is not doing anything?
