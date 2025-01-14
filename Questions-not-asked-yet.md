@@ -6,7 +6,7 @@
 ### How to get map seed?
 - You **cannot** get it as terrain generator does not use seed.
 ### May I suggest something?
-- Of course you can, go to the 'Disscussions' tab.
+- Of course you can, navigate to the 'Disscussions' tab.
 ### Why this game sucks?
 - I am a very bad programmer and I use a great deal of time searching the Internet to learn how to do anything.
 ### How to check army's health?
