@@ -30,8 +30,8 @@ On top of that in combat matters:
 ### Damage  
 Damage is calculated using this formula:  
 
-Damage taken by army 2 = (Strength of army1 * 1.1 - 0.6 * strength of army2)+4  
-Damage taken by army 1 = (Strength of army2 * 1.1 - 0.6 * strength of army1)+4  
+Damage taken by army 2 = (1.5*((Strength of army1 * 1.1 +1)- 0.6 * strength of army2))+4  
+Damage taken by army 1 = (1.5*((Strength of army2 * 1.1 +1) - 0.6 * strength of army1))+4  
   
 ### Important information about combat!  
 - Damage cannot be lower than 4.  
