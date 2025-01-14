@@ -1,6 +1,6 @@
 Here you can find a few pieces of information about how Bellum works.  
 ## Movement system  
-A very important aspect of Bellum is movement as armies need to move first before fighting. I will tell you how it works:  
+A very important aspect of Bellum et Tributum is movement as armies need to move first before fighting. I will tell you how it works:  
 Each army has a movement (also called march) value which determines how far the army can move:
 - Spearman , an archer, guard and a settler all have march value of 3,
 - Horseman has value of 4,
