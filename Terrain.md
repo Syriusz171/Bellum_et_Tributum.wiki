@@ -20,7 +20,7 @@ Terrain is a type of tile:
  Cost only 0.5 movement (or marches as it is called in the game files) to move into.
 ### Terrain generation type:
 - Flats are the oldest map, features te only mountain in the middle and no more,
-- Track map features tracks that allows for faster movementand a great deal of mountais,
+- Track map features tracks that allows for faster movement and a great deal of mountains,
 - Start terrain generation type makes 6x6 small map in corner of the main menu.
 - Deserted (unused) map has more empty tiles than orther map types.
 ### How does the terrain generator work?
