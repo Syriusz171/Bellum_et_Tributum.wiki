@@ -32,7 +32,7 @@ makes 1 bow per turn using 1.05 lumber and pays taxes of 0.15 gold per turn.
 ### Warming  
 Villages eat food even when they are ruined (except the farming one)!  
 ## Production of goods:
-Production of goods <ins>does not stop when player is out of food </ins>, however **it does ** when village is ruined.  
+Production of goods <ins>does not stop when player is out of food </ins>, however **it does** when village is ruined.  
 If player's lumber stocks are too low, bows and spears are not produced, until there is enough lumber.  
 ## Founding villages:
 In order to found a village you will need a settler. Settler can found villages at a cost of:
