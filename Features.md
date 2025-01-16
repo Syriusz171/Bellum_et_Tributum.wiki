@@ -13,17 +13,17 @@ Also each tile has its own cost that army has to 'pay' in order to move into it 
 - Lasty mountains have (theoretically) cost of 2 and type of <ins>5</ins>.  
 Movement type is type of surface; 1 is land, 2 is water (no tiles have it) and 5 is mountains.  
 Unit cannot move into tile that has other than its movement type. Since all armies have movement type of 1,  
-no army can climb mountains (maybe one day I will make one with types of 1 and 5.
+no army can climb mountains (maybe one day I will make one with types of 1 and 5).
 ## Combat system
 In Bellum your armies can fight, kill other armies and conquer villages. Here it is explained how it works:  
 Each army has a few statistics that have influence on combat:
 - Base attack (BS) is base strength of your (or enemy's) army when attacking,
 - Base defence (BD) is base strength of army when defending,
 - Anti-infantry bonus (AI) is bonus to strength when fighting against infantry formations,
-- Anti-cavalry bonus (AC)is the same as anti-infantry but agaist cavalry formations,
+- Anti-cavalry bonus (AC) is the same as anti-infantry but agaist cavalry formations,
 - Siege bonus (SB) is added when army is attacking a village or a town,
 - Village bonus (VB) is added when army is defending in town or a village,
-- Health is ... well, health. If it is negative or zero, unit dies. Health below 50% of max health gives negative 1 to strength.
+- Health is ... well, health. If it is negative or zero, unit dies. Health below 50% of max health gives negative 1 to strength.  
 On top of that in combat matters:  
 - Food, if you do not have some, you get -3 to strength,
 - Defence strength of village if army is defending in it. 0.5 of village's strength is added to army's strength.
