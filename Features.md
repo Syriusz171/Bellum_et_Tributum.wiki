@@ -11,7 +11,7 @@ Also each tile has its own cost that army has to 'pay' in order to move into it 
 - Forest has cost of 1.5 and type of 1,
 - Track has cost of 0.5 (the smallest in the game) and type of 1,
 - Lasty mountains have (theoretically) cost of 2 and type of <ins>5</ins>.  
-Movement type is type of surface; 1 is land, 2 is water (no tiles have it) and 5 is mountains.  
+Movement type is type of surface; 1 is land, 2 is water (work in progress) and 5 is mountains.  
 Unit cannot move into tile that has other than its movement type. Since all armies have movement type of 1,  
 no army can climb mountains (maybe one day I will make one with types of 1 and 5).
 ## Combat system
