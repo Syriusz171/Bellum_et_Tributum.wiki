@@ -5,7 +5,7 @@ There are a few types of villages in this game:
 - City
 ![city](https://github.com/user-attachments/assets/4f1ba69f-b0ee-423d-b427-656f36e8a8cb)
  is your starting point. It has very high health (225) and defence strength (30) so it is very hard to capture it.
-  - It produces 5 gold per turn and 2 spears using 2 wood. Also it consumes 3 food per turn,
+  - It produces 5 gold per turn and 10 spears using 2 wood. Also it consumes 3 food per turn,
   - Unlike villages, it can recruit multiple armies in the same turn.
   - Cannot be founded!
 - Villages have similar costs to each other and also the same defence and health.
@@ -14,23 +14,25 @@ There are a few types of villages in this game:
  makes 5 lumber per turn and pays taxes of 0.1 gold per turn.
   - Farming village (ID:2)
 ![village_food](https://github.com/user-attachments/assets/db0be119-ca82-415b-a66b-e43d2999737b)
- makes 5 food per turn and pays taxes of 0.1 gold per turn.
+ makes 6 food per turn and pays taxes of 0.1 gold per turn.
   - Spear-producing village (ID:3)
 ![village_spear](https://github.com/user-attachments/assets/bfa39c84-900b-444e-b7ff-6cefb3a048dc)
- makes 1 spear per turn using 1 lumber and pays taxes of 0.15 gold per turn.
+ makes 5 spears per turn using 1 lumber and pays taxes of 0.15 gold per turn.
   - Bow-producing village (ID:4) 
 ![village_bow](https://github.com/user-attachments/assets/1dd5533c-863b-4596-8b19-57182259d46b)
 makes 1 bow per turn using 1.05 lumber and pays taxes of 0.15 gold per turn.
   - Gold-mining village (ID:5)
 ![village_gold](https://github.com/user-attachments/assets/cb2aaaab-7dbf-45a6-bea6-63295ca6dbf1)
- mines 10 gold per turn using 1 lumber.
+ mines 10 gold per turn using 1 lumber. Pays taxes of 0.2 gold per turn.
+  - Silver-mining village (ID:6) produces 6 gold per turn using 0.75 lumber. Pays taxes of 0.15 gold.
 ## Food consumption
 - City eats 3 food per turn.
 - 'Lumber', 'spear' and 'bow' villages all eat 1 food per turn.
 - Gold-mining village eats 2 food per turn.
-- Farming villages do not eat.
+- Salt-mining village eats 1.15 food per turn.
+- Farming villages used to not eat but now they do eat 1 food per turn.
 ### Warming  
-Villages eat food even when they are ruined (except the farming one)!  
+Villages eat food even when they are ruined (even the farming one)!  
 ## Production of goods:
 Production of goods <ins>does not stop when player is out of food </ins>, however **it does** when village is ruined.  
 If player's lumber stocks are too low, bows and spears are not produced, until there is enough lumber.  
@@ -60,5 +62,3 @@ Villages, like armies, health 2 health per turn.
 - Prevent enemy from conquering your villages as they are yours.
 ## Some pseudo-random pieces of information:
 - Villages have morale.
-- Soon, there will be another type of village, the salt-mining village. It would be cheaper than gold mine and generate less wealth.  
-There would be salt deposits, gold deposits would be rare.
