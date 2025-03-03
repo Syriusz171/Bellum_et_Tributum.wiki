@@ -24,7 +24,8 @@ makes 1 bow per turn using 1.05 lumber and pays taxes of 0.15 gold per turn.
   - Gold-mining village (ID:5)
 ![village_gold](https://github.com/user-attachments/assets/cb2aaaab-7dbf-45a6-bea6-63295ca6dbf1)
  mines 10 gold per turn using 1 lumber. Pays taxes of 0.2 gold per turn.
-  - Silver-mining village (ID:6) produces 6 gold per turn using 0.75 lumber. Pays taxes of 0.15 gold.
+  - Salt-mining village (ID:6) produces 6 gold per turn using 0.75 lumber. Pays taxes of 0.15 gold.
+  - Port town (ID:8) produces 2 spears and 0.5 bows per turn. Pays taxes of 3 gold per turn.
 ## Food consumption
 - City eats 3 food per turn.
 - 'Lumber', 'spear' and 'bow' villages all eat 1 food per turn.
