@@ -1,19 +1,24 @@
 Here you can find a few pieces of information about how Bellum works.  
 ## Movement system  
-A very important aspect of Bellum et Tributum is movement as armies need to move first before fighting. I will tell you how it works:  
+A very important aspect of Bellum et Tributum is movement as armies need to move first before fighting. Let me tell you how it works:  
 Each army has a movement (also called march) value which determines how far the army can move:
 - Spearman , an archer, guard and a settler all have march value of 3,
 - Horseman has value of 4,
 - Catapult has only 2.5.  
+- Ships have value of 4.
+- Alpinist unit has value of 3.5.
 ### Movement cost
 Also each tile has its own cost that army has to 'pay' in order to move into it and a 'movement type':
 - Empty tile, fertile lands and gold deposits all have movement cost of 1, and movement type of 1,
 - Forest has cost of 1.5 and type of 1,
 - Track has cost of 0.5 (the smallest in the game) and type of 1,
-- Lasty mountains have (theoretically) cost of 2 and type of <ins>5</ins>.  
-Movement type is type of surface; 1 is land, 2 is water (work in progress) and 5 is mountains.  
-Unit cannot move into tile that has other than its movement type. Since all armies have movement type of 1,  
-no army can climb mountains (maybe one day I will make one with types of 1 and 5).
+- Water tiles have cost of 1 and type of 2.
+- Searocks are like water tiles but with cost of 1.5.
+- Mountains have cost of 3.5 and type of <ins>5</ins>. 
+- High mountains are impassable. 
+Movement type is type of surface; 1 is land, 2 is water and 5 is mountains.  
+Unit cannot move into tile that has other than its movement type. To move an army into a water tile, you need a ship there!
+Mountains are only passable to alpinist units!
 ## Combat system
 In Bellum your armies can fight, kill other armies and conquer villages. Here it is explained how it works:  
 Each army has a few statistics that have influence on combat:
