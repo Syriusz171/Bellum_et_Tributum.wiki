@@ -6,4 +6,3 @@ turn-based strategy games! The game will include more-like RTS resourse system a
 ### WARMING
 Game is being made VERY badly but I will attempt to fix it!  
 It is now playable.
-And I have not played any turn-based strategy games ever!
