@@ -28,9 +28,10 @@ can be mined with lower efficiency and cost than gold deposit. More common than 
 ### Terrain generation type (also known as "maps"):
 - Flats are the oldest map, features the only mountain in the middle and no more,
 - Track map features tracks that allows for faster movement and a great deal of mountains,
-- Rich center map has (almost) all resourses between players. Players are forces to fight for resourses,
+- Rich center map has (almost) all resourses between players. Players are forced to fight for resourses,
 - Start terrain generation type makes 6x6 small map in corner of the main menu.
 - Deserted (unused) map has more empty tiles than orther map types.
+- Yorktown and Bastion maps are pre-made! They are always the same.
 ### How does the terrain generator work?  
 NOTICE! This applies to new MK2 generation mechanic, "rich center" map uses old MK1 generator!  
 - First Bellum et Tributum tries to generate terrain on all tiles,
